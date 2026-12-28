@@ -1,0 +1,1 @@
+{"accuracy": 0.62, "macro_f1": 0.62, "train_size": 5685, "test_size": 1422, "labels": ["negative", "neutral", "positive"], "confusion_matrix": [[295, 152, 27], [184, 217, 73], [17, 87, 370]]}

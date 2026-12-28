@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: reviewlens
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt && python train.py
+    startCommand: gunicorn app:app --workers 1 --timeout 120
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.3
